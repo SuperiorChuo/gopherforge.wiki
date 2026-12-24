@@ -27,7 +27,7 @@
 
 ## What's new in v2.5.0
 
-- **Dual-Mode Kubernetes Helm Chart**: `platform/deploy/helm/go-admin-kit/` toggles cleanly between `classic` (12 standalone HA services) and `allinone` (`allinone-core` 6-in-1 + 6 engines), shipping automated `cert-manager` internal gRPC mTLS (`templates/grpc-mtls.yaml`), `NetworkPolicy`, HPA, PDB, and `ServiceMonitor`.
+- **Dual-Mode Kubernetes Helm Chart**: `platform/deploy/helm/go-admin-kit/` toggles cleanly between `allinone` (`allinone-core` 6-in-1 + 6 engines) and `microservices` (12 standalone HA services) (`allinone-core` 6-in-1 + 6 engines), shipping automated `cert-manager` internal gRPC mTLS (`templates/grpc-mtls.yaml`), `NetworkPolicy`, HPA, PDB, and `ServiceMonitor`.
 - **Full-Stack `2+` HA Across All 12 Services**: Redis-backed `leader.RunSingleton` election and `cc` Redis Pub/Sub Hub eliminate every `replicas: 1` bottleneck.
 - **Zero-Trust Perimeter & 7/7 PostgreSQL RLS `strict`**: Edge `internal-api-deny` (`403` via `noop@internal`), zero-restart mutual-TLS internal gRPC (`monitor:9081`, `audit:9082`, `identity:9083`) + `GRPC_INTERNAL_TOKEN`, and database-enforced `FORCE ROW LEVEL SECURITY` (DefaultDeny) across all 7 domains.
 

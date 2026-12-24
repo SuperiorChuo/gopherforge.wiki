@@ -25,7 +25,7 @@
 
 ## v2.5.0 企业级能力亮点
 
-- **双模 Kubernetes Helm Chart**：`platform/deploy/helm/go-admin-kit/` 支持 `classic`（12 独立微服务）与 `allinone`（6 核合一 `allinone-core`）一键切换，内置 `cert-manager` 双向 mTLS、HPA、PDB 与 `ServiceMonitor`。
+- **双模 Kubernetes Helm Chart**：`platform/deploy/helm/go-admin-kit/` 支持 `allinone`（6 核合一 `allinone-core`）与 `microservices`（12 独立微服务）（6 核合一 `allinone-core`）一键切换，内置 `cert-manager` 双向 mTLS、HPA、PDB 与 `ServiceMonitor`。
 - **全栈 12 服务 `2+` 副本高可用**：`leader.RunSingleton` 选主与 `cc` Redis Pub/Sub Hub 彻底解除 `replicas: 1` 单点限制。
 - **零信任与 7/7 PostgreSQL RLS `strict`**：Traefik 边缘 `internal-api-deny`（`403`）、内部 gRPC 双向 mTLS 热轮转 + `GRPC_INTERNAL_TOKEN`，以及全部 7 大业务域强制 `FORCE ROW LEVEL SECURITY`（DefaultDeny）。
 - **三大横向引擎企业拓扑**：FreeSWITCH Kamailio 5.8 SBC 集群与实时 VoiceGW / AI Voicebot、AI Agent Kernel v4 + Model Fabric + RAG v2、IM 协议 v2 + 可选 Centrifugo / JetStream + 六端 SDK。
